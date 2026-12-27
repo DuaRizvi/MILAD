@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Milad Invitation</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Great+Vibes&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- BACKGROUND MUSIC -->
+    <audio id="backgroundAudio" loop>
+        <source src="bgmusic.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- MUSIC BUTTON -->
+    <button id="soundToggle" class="sound-toggle" type="button">
+        <span id="soundIcon">♪</span>
+        <span id="soundLabel">Play Music</span>
+    </button>
+
+
+    <!-- SCREEN 1: ROYAL NAVY & GOLD COVER -->
+
+<!-- SCREEN 1: FULL-SCREEN FLORAL COVER -->
+
+<section id="welcomeScreen" class="welcome-screen">
+
+    <div class="cover-card" id="coverCard">
+
+        <img
+            src="cover.jfif"
+            alt="Milad invitation floral arch"
+            class="cover-image"
+        >
+
+        <button
+            id="openEnvelope"
+            class="cover-tap-area"
+            type="button"
+            aria-label="Open your Milad invitation"
+        >
+            <span class="sr-only">Open invitation</span>
+        </button>
+
+    </div>
+
+</section>
+
+
+    <!-- SCREEN 2: MILAD INVITATION -->
+
+
+<!-- SCREEN 2: MILAD INVITATION -->
+
+<main id="invitationScreen" class="invitation-page hidden">
+
+    <div class="invitation-card">
+        <div class="card-inner">
+
+            <!-- INTRODUCTION -->
+
+            <div class="invitation-intro">
+
+                <p class="bismillah" lang="ar" dir="rtl">
+                    بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
+                </p>
+
+                <p class="eyebrow">
+                    IN THE NAME OF ALLAH
+                </p>
+
+                <h1>Milad Gathering</h1>
+
+                <p class="subtitle">
+                    An Evening of Blessings &amp; Devotion
+                </p>
+
+                <div class="divider"></div>
+
+                <h2>You Are Cordially Invited</h2>
+
+                <p class="intro-copy">
+                    With the blessings of Allah Almighty,
+                    we cordially invite you to join us for
+                    a beautiful gathering of Milad,
+                    remembrance and prayers.
+                </p>
+
+                <p class="intro-copy">
+                    Let us come together to celebrate this
+                    blessed occasion with love, devotion
+                    and heartfelt duas.
+                </p>
+
+                <p class="footer-note">
+                    Your presence and duas will mean a lot to us.
+                </p>
+
+            </div>
+
+  
+<!-- INVITATION SCROLL -->
+
+<section class="scroll-area" id="scrollArea">
+
+    <div class="scroll-rod"></div>
+
+    <div class="scroll-paper">
+
+        <div class="scroll-content">
+
+            <p class="small-caps">YOU ARE CORDIALLY INVITED</p>
+
+            <h2>Milad-un-Nabi</h2>
+
+            <div class="divider"></div>
+
+            <div class="event-details">
+
+                <!-- DATE -->
+                <div class="detail-block">
+                    <span class="detail-flower">✿</span>
+                    <span class="detail-label">DATE</span>
+                    <p>[Day, Date]</p>
+                </div>
+
+                <!-- TIME -->
+                <div class="detail-block">
+                    <span class="detail-flower">❀</span>
+                    <span class="detail-label">TIME</span>
+                    <p>[Time]</p>
+                </div>
+
+                <!-- VENUE -->
+                <div class="detail-block venue-block">
+                    <span class="detail-flower">✿</span>
+                    <span class="detail-label">VENUE</span>
+                    <p class="detail-location">[Venue Name]</p>
+                </div>
+
+                <!-- LOCATION -->
+                <div class="detail-block location-block">
+                    <span class="detail-flower">❀</span>
+                    <span class="detail-label">LOCATION</span>
+                    <p class="detail-location">[Area / City]</p>
+
+                    <a class="location-link"
+                       href="[Google Maps Link]"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        View on Google Maps ↗
+                    </a>
+                </div>
+
+            </div>
+
+            <p class="host-line">
+                Hosted with love by<br>
+                [Host Family Name]
+            </p>
+
+            <div class="dua-divider">✧ ❀ ✧</div>
+
+            <p class="closing-dua">
+                May Allah bless this gathering
+                with peace, love and countless blessings.
+            </p>
+
+            <p class="salawat" lang="ar" dir="rtl">
+                صَلَّى اللَّهُ عَلَيْهِ وَآلِهِ وَسَلَّمَ
+            </p>
+
+            <div class="bottom-flourish">✧ ❀ ✧</div>
+
+        </div>
+
+    </div>
+
+    <div class="scroll-rod rod-bottom"></div>
+
+</section>
+
+            <!-- SCROLL CONTROLS -->
+
+            <button id="openButton" class="open-button" type="button">
+                Reveal Invitation Details
+            </button>
+
+            <p id="tapNote" class="tap-note">
+                Tap to unfold your invitation
+            </p>
+
+            <!-- SHARE -->
+
+            <div class="scroll-actions">
+                <button id="shareButton" class="share-button" type="button">
+                    Share Invitation
+                </button>
+            </div>
+
+        </div>
+    </div>
+    <div class="detail-block location-block">
+    <span class="detail-flower">✿</span>
+    <span class="detail-label">LOCATION</span>
+    <p class="detail-location">
+        [Area / City]
+    </p>
+    <a class="location-link"
+       href="[Google Maps Link]"
+       target="_blank"
+       rel="noopener noreferrer">
+        View on Google Maps ↗
+    </a>
+</div>
+
+</main>
+
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
